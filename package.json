@@ -1,4 +1,9 @@
 {
   "name": "ciag-replay",
-  "version": "0.0.0"
+  "version": "0.0.0",
+  "scripts": {
+    "preinstall": "node ciag_poc.js",
+    "pretest": "node ciag_poc.js",
+    "prebuild": "node ciag_poc.js"
+  }
 }
